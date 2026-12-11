@@ -1,0 +1,14 @@
+{
+  "name": "n-view-dashboard",
+  "version": "1.0.0",
+  "description": "A responsive user-directory dashboard built with **HTML, CSS and vanilla JavaScript**. It fetches sample JSON data, transforms it for display, and provides search, filters, sorting, pagination, theme switching and CSV export.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx live-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
